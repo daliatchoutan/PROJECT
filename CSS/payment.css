@@ -1,0 +1,89 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffaf0;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #ffefd5;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.payment-form {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+
+.payment-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.payment-form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.payment-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.payment-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #ff69b4;
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.payment-form button:hover {
+    background-color: #ff1493;
+}
+
+
+.payment-form .back-btn {
+    display: inline-block;
+    margin-top: 15px;
+    text-align: center;
+    width: 100%;
+    padding: 12px;
+    background-color: #ddd;
+    color: #333;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.payment-form .back-btn:hover {
+    background-color: #bbb;
+}
+
+
+@media screen and (max-width: 500px) {
+    .payment-form {
+        margin: 30px 20px;
+        padding: 20px;
+    }
+}

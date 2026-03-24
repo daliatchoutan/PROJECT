@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb, #ffffff);
+}
+
+
+.container {
+    padding: 40px;
+}
+
+
+h1 {
+    color: #6a0dad;
+    text-align: center;
+}
+
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+input {
+    padding: 10px;
+    margin: 8px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    background: #6a0dad;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5a0099;
+}
+
+
+.product-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+
+a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+p {
+    margin: 10px 0;
+}
+.dashboard {
+    padding: 60px 40px;
+}
+
+.dashboard h2 {
+    text-align: center;
+    color: #8e2de2;
+    margin-bottom: 50px;
+}
+
+.dashboard-section {
+    background: rgba(255,255,255,0.85);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.dashboard-section h3 {
+    margin-bottom: 15px;
+    color: #ff69b4;
+}
+
+.dashboard-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.dashboard-section li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
